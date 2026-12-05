@@ -1,0 +1,1 @@
+print("BotStickers iniciado")
